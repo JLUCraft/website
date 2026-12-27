@@ -19,15 +19,15 @@
   },
   "devDependencies": {
     "@types/markdown-it-container": "^4.0.1",
-    "@types/node": "^26.6.5",
+    "@types/node": "^26.6.12",
     "markdown-it-container": "^4.0.0",
-    "oxfmt": "^0.78.0",
-    "oxlint": "^1.93.0",
-    "oxlint-tsgolint": "^7.0.2006",
-    "tsx": "^4.23.15",
-    "typescript": "^7.0.2",
+    "oxfmt": "^0.84.0",
+    "oxlint": "^1.99.0",
+    "oxlint-tsgolint": "^7.1.2000",
+    "tsx": "^4.23.16",
+    "typescript": "^7.1.2",
     "vitepress": "^1.6.4",
-    "vue": "3.5.44"
+    "vue": "3.5.48"
   },
   "patchedDependencies": {
     "vitepress@1.6.4": "patches/vitepress@1.6.4.patch"
